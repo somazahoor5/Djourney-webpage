@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PT DJOURNEY FOOD INDONESIA</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="NEWS.css">
+</head>
+
+<body>
+
+  <header>
+    <h2 class="logo">DJourney Food</h2>
+
+    <nav>
+      <ul>
+        <i class="fa-solid fa-xmark close-icon"></i>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">Contact</a></li>
+
+
+
+      </ul>
+      <i class="fa-solid fa-bars menu"></i>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Delicious Food For Everyone</h1>
+    <p>Fresh & Tasty Meals Everyday</p>
+    <button>Order Now</button>
+  </section>
+
+  <section class="about">
+    <h2>About Us</h2>
+    <p>We serve fresh and delicious food made with love. Our mission is to provide the best quality meals.</p>
+  </section>
+
+  <section class="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-container">
+      <div class="card">
+        <img src="b.jpg" alt="Burger">
+        <h3>Burger</h3>
+        <p>$8</p>
+      </div>
+      
+      <div class="card">
+        <img src="p.jpg" alt="Pizza">
+        <h3>Pizza</h3>
+        <p>$12</p>
+      </div>
+
+      <div class="card">
+        <img src="w.jpg" alt="Sandwich">
+        <h3>Sandwich</h3>
+        <p>$6</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@foodhub.com</p>
+    <p>Phone: +123456789</p>
+  </section>
+
+  <footer>
+    <p>© 2026 FoodHub. All Rights Reserved.</p>
+  </footer>
+  <script>
+    const menuIcon = document.querySelector("nav .menu");
+    const navList = document.querySelector("nav ul");
+    const closeIcon = document.querySelector(".close-icon");
+
+    menuIcon.addEventListener("click", () => {
+      navList.classList.add("show");
+    });
+
+    closeIcon.addEventListener("click", () => {
+      navList.classList.remove("show");
+    });
+    </script>
+</body>
+
+</html>
